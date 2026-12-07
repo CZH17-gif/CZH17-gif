@@ -8,6 +8,10 @@ I work on embodied AI, multimodal perception, and reproducible model evaluation.
 - **Large and multimodal models:** reproducible inference and evaluation, especially for video and sensor inputs.
 - **Autonomous driving:** perception and algorithm evaluation.
 
+## Selected work
+
+- **Local RAG on Windows (Jan 2026):** Deployment notes for Xinference and LangChain-Chatchat on an RTX 3060 with 6 GB of VRAM, covering dependency isolation, model storage, and port conflicts. [Deployment notes (中文)](https://czh17-gif.github.io/2026/01/20/%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B21/) · [Environment isolation (中文)](https://czh17-gif.github.io/2026/01/28/%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B22/)
+
 ## Links
 
 - [Personal site](https://czh17-gif.github.io/)
