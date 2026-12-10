@@ -10,6 +10,8 @@ I work on embodied AI, multimodal perception, and reproducible model evaluation.
 
 ## Selected work
 
+- **LeRobot SO-101 3D replay:** In a synthetic browser check, trimming a recording made the viewer pass 286.48° instead of 5° to the 3D model for the same frame. An explicit unit setting restored 5° in both clips while preserving Auto as the default and leaving the gripper unchanged. [Upstream PR #229](https://github.com/huggingface/lerobot-dataset-visualizer/pull/229) · [Regression tests](https://github.com/CZH17-gif/lerobot-dataset-visualizer/blob/fab4dde351701f157feb00b004235be2aa6d8f7a/src/lib/__tests__/replay-angle-unit.test.ts). AI-assisted; no physical robot test.
+
 - **Local RAG on Windows (Jan 2026):** Deployment notes for Xinference and LangChain-Chatchat on an RTX 3060 with 6 GB of VRAM, covering dependency isolation, model storage, and port conflicts. [Deployment notes (中文)](https://czh17-gif.github.io/2026/01/20/%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B21/) · [Environment isolation (中文)](https://czh17-gif.github.io/2026/01/28/%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B22/)
 
 ## Links
