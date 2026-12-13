@@ -1,10 +1,3 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/robotics-motion-still.svg">
-    <img src="./assets/robotics-motion.svg" width="100%" alt="Zhihao Chen · Robotics / Embodied AI，深色背景上的动态机械臂">
-  </picture>
-</div>
-
 **陈志浩 · 机器人、具身智能与多模态感知**
 
 关注机器人操作、数据回放与模型评测。这里放能看、能跑、能核对的工作。
