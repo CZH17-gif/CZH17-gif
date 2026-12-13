@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-labelledby="title desc">
+<title id="title">Zhihao Chen — Robotics &amp; embodied intelligence</title>
+<desc id="desc">Midnight-blue banner with a metallic articulated robot arm. The shoulder, elbow, wrist and gripper move in a slow loop.</desc>
+<defs>
+  <linearGradient id="night" x2="1" y2=".52"><stop stop-color="#0a101b"/><stop offset=".55" stop-color="#111a31"/><stop offset="1" stop-color="#0a1830"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#375cb5" stop-opacity=".42"/><stop offset="1" stop-color="#18213c" stop-opacity="0"/></radialGradient>
+  <linearGradient id="metal" x2=".2" y2="1"><stop stop-color="#eef6ff"/><stop offset=".17" stop-color="#99abc8"/><stop offset=".49" stop-color="#455c82"/><stop offset=".56" stop-color="#2b3f64"/><stop offset="1" stop-color="#101c38"/></linearGradient>
+  <linearGradient id="housing" x2="0" y2="1"><stop stop-color="#51668c"/><stop offset=".48" stop-color="#263a5d"/><stop offset="1" stop-color="#152440"/></linearGradient>
+  <linearGradient id="electric"><stop stop-color="#7baeff"/><stop offset="1" stop-color="#a2fcf1"/></linearGradient>
+  <linearGradient id="floorFade" x2="0" y2="1"><stop stop-color="#8199d1" stop-opacity=".27"/><stop offset="1" stop-color="#5d7cb7" stop-opacity=".04"/></linearGradient>
+  <pattern id="lattice" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0h24" stroke="#869ac7" stroke-opacity=".14" fill="none"/><circle cx="0" cy="0" r="1.2" fill="#839bc7" opacity=".3"/></pattern>
+  <clipPath id="edge"><rect width="1000" height="232" rx="17"/></clipPath>
+  <g id="servo">
+    <circle r="19" fill="#14233e" stroke="#10172a" stroke-width="2"/>
+    <circle r="16.4" fill="url(#housing)" stroke="#9ab4dc" stroke-width="1.3"/>
+    <circle r="13" fill="#131f38" stroke="#627ca7" stroke-width="1"/>
+    <path d="M-10-8A13 13 0 0 1 11-7" fill="none" stroke="url(#electric)" stroke-width="1.9" stroke-linecap="round"/>
+    <circle r="8.5" fill="url(#metal)" stroke="#8296bc" stroke-width=".8"/>
+    <circle r="4" fill="#263656"/><path d="M-2 1L1-2" stroke="#c7daed" stroke-width=".9"/>
+    <g fill="#c6d0e6"><circle cx="-13" cy="2" r="1.2"/><circle cx="3" cy="12.4" r="1.1"/><circle cx="11" cy="6.6" r="1.1"/></g>
+  </g>
+  <style>
+    .shoulder,.elbow,.wrist,.finger-a,.finger-b { transform-origin: 0px 0px; }
+    @keyframes shoulder {0%,100%{transform:rotate(-60deg)} 37%{transform:rotate(-41deg)} 64%{transform:rotate(-52deg)} 85%{transform:rotate(-65deg)}}
+    @keyframes elbow {0%,100%{transform:rotate(72deg)} 37%{transform:rotate(70deg)} 64%{transform:rotate(42deg)} 85%{transform:rotate(69deg)}}
+    @keyframes wrist {0%,100%{transform:rotate(17deg)} 37%{transform:rotate(17deg)} 64%{transform:rotate(20deg)} 85%{transform:rotate(11deg)}}
+    @keyframes pinch-a {0%,26%,88%,100%{transform:rotate(-13deg)} 44%,68%{transform:rotate(6deg)}}
+    @keyframes pinch-b {0%,26%,88%,100%{transform:rotate(13deg)} 44%,68%{transform:rotate(-6deg)}}
+    @keyframes pulse {0%,100%{opacity:.42} 50%{opacity:.92}}
+    @keyframes stream {from{stroke-dashoffset:0} to{stroke-dashoffset:-257}}
+    @media (prefers-reduced-motion: no-preference) {
+      .shoulder{animation:shoulder 8s ease-in-out infinite}
+      .elbow{animation:elbow 8s ease-in-out infinite}
+      .wrist{animation:wrist 8s ease-in-out infinite}
+      .finger-a{animation:pinch-a 8s ease-in-out infinite}
+      .finger-b{animation:pinch-b 8s ease-in-out infinite}
+      .pulse{animation:pulse 4s ease-in-out infinite}
+      .stream{animation:stream 8s linear infinite}
+    }
+  </style>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1000" height="232" fill="url(#night)"/>
+<ellipse cx="776" cy="104" rx="270" ry="171" fill="url(#halo)"/>
+<path d="M548 0h452v232H548z" fill="url(#lattice)"/>
+<path d="M601 0l-49 232M964 0l-42 232" stroke="#7d9bce" stroke-opacity=".14" fill="none"/>
+<g fill="none" stroke="#a4b8e8" stroke-opacity=".15">
+<circle cx="773" cy="112" r="127"/><circle cx="773" cy="112" r="98" stroke-dasharray="2 7"/>
+<path d="M621 112h304M773 11v203M562 33h64l28 23M936 173h-19l-27-23"/>
+<path d="M550 208h465m-451 9h419m-464 10h454m-407 5 157-56m-56 56 100-56m8 56 35-56m74 56-32-56m141 56-96-56" stroke="url(#floorFade)"/>
+</g>
+<g fill="#9eafce" font-family="DejaVu Sans Mono,monospace" font-size="11" letter-spacing="1.2">
+<text x="940" y="31" text-anchor="end">MOTION STUDY / 01</text>
+<text x="941" y="202" text-anchor="end">ARTICULATED ARM</text>
+</g>
+<path d="M47 45h28" stroke="#82e2f3" stroke-width="2"/>
+<text x="85" y="49" fill="#a1d9f2" font-family="DejaVu Sans Mono,monospace" font-size="12" letter-spacing="2.4">ROBOTICS / EMBODIED AI</text>
+<text x="45" y="121" fill="#f2f7ff" font-family="DejaVu Sans,Arial,sans-serif" font-size="57" font-weight="bold" letter-spacing="-1.8">Zhihao Chen</text>
+<text x="48" y="155" fill="#bac9e4" font-family="DejaVu Sans,Arial,sans-serif" font-size="18">Manipulation · Perception · Evaluation</text>
+<path d="M48 174H505" stroke="#768cb3" stroke-opacity=".28"/>
+<circle cx="52" cy="198" r="3" fill="#9eedf1"/>
+<text x="65" y="202" fill="#8da5c9" font-family="DejaVu Sans Mono,monospace" font-size="11" letter-spacing="1.8">CZH17-GIF / SELECTED WORK</text>
+<g transform="translate(653 178)">
+  <ellipse cy="27" rx="71" ry="15" fill="#080d18" opacity=".68"/>
+  <path d="M-66 17L-43 7H30l26 10v12l-22 7h-73l-27-7z" fill="#15243e" stroke="#3e5c87"/>
+  <path d="M-66 17l27 8h73l22-8M-39 25v11m73-11v11" fill="none" stroke="#526b94"/>
+  <path d="M-39 12l8-20h51l14 20-14 6h-46z" fill="url(#housing)" stroke="#6a83ad"/>
+  <path d="M-30 20h47" stroke="#8be7ef" opacity=".5" stroke-width="1.5"/>
+  <g class="shoulder" transform="rotate(-60)">
+    <path d="M4-15L33-12 91-17l24 4 6 30-23 6-62-7L3 17z" fill="#091126" stroke="#0b1630" stroke-width="5"/>
+    <path d="M4-16L34-13 93-18l21 5 6 27-19 7-66-8L5 16z" fill="url(#metal)" stroke="#a7bddc" stroke-width="1.1"/>
+    <path d="M23-8L37-6 94-10l12 3 4 11-15 5-58-3-16 1z" fill="#1a2b4a" stroke="#6684ae" stroke-width=".8"/>
+    <path d="M26 1h12l56-4 9 2" fill="none" stroke="#59a2d1" stroke-width="1.4"/>
+    <path d="M26 1h12l56-4 9 2" fill="none" stroke="#b0fffa" stroke-width="2" stroke-dasharray="16 241" class="stream"/>
+    <path d="M40 10l7 1m1 1 7 1m1 1 7 1" stroke="#acc9ed" stroke-opacity=".7"/>
+    <g transform="translate(108 0)">
+      <g class="elbow" transform="rotate(72)">
+        <path d="M0-13l28 2 66-4 16 6v19l-14 6L26 9 0 13z" fill="#090f20" stroke="#0b1530" stroke-width="5"/>
+        <path d="M1-14l31 2 64-3 14 6v17l-15 8L31 9 1 13z" fill="url(#metal)" stroke="#9ab2d8"/>
+        <path d="M23-6h62l10 4v6l-10 3-61-4z" fill="#203452" stroke="#557098" stroke-width=".7"/>
+        <path d="M33-3h49l10 2" stroke="#b6e6ff" opacity=".72" fill="none"/>
+        <path d="M51 9l24 2" stroke="#728bb1" stroke-width="1"/>
+        <g transform="translate(104 0)">
+          <g class="wrist" transform="rotate(17)">
+            <path d="M1-11h25l10 5V6l-10 5H1z" fill="url(#metal)" stroke="#a0b5d5"/>
+            <path d="M23-11V11M29-9V9M35-5V5" stroke="#283d61" stroke-width="2"/>
+            <circle cx="16" r="2.5" fill="#a4effa" class="pulse"/>
+            <g transform="translate(34 -7)"><g class="finger-a" transform="rotate(-13)"><path d="M0-3l9-3 14 3-3 4-9-1-9 5z" fill="url(#metal)" stroke="#96b6d8"/></g></g>
+            <g transform="translate(34 7)"><g class="finger-b" transform="rotate(13)"><path d="M0 3l9 3 14-3-3-4-9 1-9-5z" fill="url(#metal)" stroke="#96b6d8"/></g></g>
+          </g>
+          <use href="#servo" transform="scale(.68)"/>
+        </g>
+      </g>
+      <use href="#servo" transform="scale(.86)"/>
+    </g>
+  </g>
+  <use href="#servo"/>
+</g>
+<rect x=".6" y=".6" width="998.8" height="230.8" rx="16.4" fill="none" stroke="#59749e" stroke-opacity=".65"/>
+</g></svg>
