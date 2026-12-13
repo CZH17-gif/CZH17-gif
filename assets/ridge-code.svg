@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="28" viewBox="0 0 544 28" preserveAspectRatio="xMaxYMid slice">
+<defs><linearGradient id="mist" x1=".32"><stop stop-color="#96b0d6" stop-opacity="0"/><stop offset=".65" stop-color="#91b7e4" stop-opacity=".2"/><stop offset=".95" stop-color="#769dcd" stop-opacity=".39"/></linearGradient></defs>
+<path d="M0 0H523V28H0Z" fill="url(#mist)"/>
+<g fill="none" stroke="#80a1cc" stroke-width="1.2"><path d="M287 25L350 18 397 21 420 9 444 18 465 12 479 19 516 6"/><path d="M365 29Q407 4 541 15" opacity=".8"/></g>
+<g fill="#4974ab"><circle cx="350" cy="18" r="2"/><circle cx="397" cy="21" r="3"/><circle cx="444" cy="18" r="2.5"/><circle cx="465" cy="12" r="3"/><circle cx="479" cy="19" r="2.5"/></g>
+<circle cx="420" cy="9" r="4" fill="#ffbc74"/><circle cx="420" cy="9" r="7" stroke="#f6b879" fill="none" opacity=".55"/>
+<path d="M317 11h.1M371 8h.1M362 14h.1M403 5h.1M490 5h.1M471 8h.1M335 6h.1" stroke="#789bca" opacity=".86" stroke-linecap="round" stroke-width="1.7"/>
+<rect x="500" width="44" height="28" rx="7" fill="#142b4d" stroke="#6893c1" stroke-opacity=".4"/>
+<path fill="#ffebc8" transform="translate(-10.0)scale(.1)" d="M5268 202Q5250 202 5239.0 191.5Q5228 181 5228 161V134Q5228 114 5239.0 103.5Q5250 93 5268 93Q5287 93 5298.0 103.5Q5309 114 5309 134V161Q5309 181 5298.0 191.5Q5287 202 5268 202ZM5268 187Q5280 187 5286.0 180.0Q5292 173 5292 161V134Q5292 121 5285.5 115.0Q5279 109 5268 109Q5257 109 5251.0 115.5Q5245 122 5245 134V161Q5245 174 5251.0 180.5Q5257 187 5268 187ZM5330 200V188Q5330 177 5334.0 170.0Q5338 163 5344.5 158.0Q5351 153 5361 150L5371 147Q5377 145 5381.0 142.5Q5385 140 5387.0 136.0Q5389 132 5389 127V126Q5389 118 5383.5 113.5Q5378 109 5369 109Q5360 109 5354.0 114.0Q5348 119 5348 128V131H5330V129Q5330 117 5335.5 109.0Q5341 101 5349.5 97.0Q5358 93 5369 93Q5380 93 5388.5 97.0Q5397 101 5402.0 108.5Q5407 116 5407 126V127Q5407 137 5403.0 144.0Q5399 151 5391.5 155.5Q5384 160 5375 163L5366 166Q5359 168 5355.0 170.5Q5351 173 5349.5 176.0Q5348 179 5348 183V184H5406V200Z"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="20" viewBox="0 0 99 20">
+<style>.bg{fill:#fff6e5;stroke:#efd7ab}.line{fill:none;stroke:#895019}text{fill:#895019}@media(prefers-color-scheme:dark){.bg{fill:#322719;stroke:#755835}.line{stroke:#ffda9a}text{fill:#ffda9a}}</style>
+<rect x=".5" y=".5" width="98" height="19" rx="5" class="bg"/>
+<g class="line" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"><path d="M7.5 3.5L10 8M11 3.5L13.5 8M16 3.5L13.5 8"/><circle cx="12" cy="12" r="4"/><path d="M11 12L12 11V14"/></g>
+<text x="22" y="14.2" font-family="system-ui,Microsoft YaHei,PingFang SC,sans-serif" font-size="11.8" font-weight="600">深圳场三等奖</text>
+</svg>
